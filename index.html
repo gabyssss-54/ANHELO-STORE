@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Anhelo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10%;
+  background: linear-gradient(to right, #fff, #f8f6f4);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 55px;
+  max-width: 500px;
+}
+
+.hero p {
+  max-width: 400px;
+  margin-top: 10px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* PRODUCTOS */
+.productos {
+  padding: 60px 50px;
+}
+
+.titulo {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.precio {
+  color: #C9A96E;
+  font-weight: bold;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* BENEFICIOS */
+.beneficios {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.beneficios div {
+  max-width: 200px;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ANHELO</div>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Accesorios</a>
+    <a href="#">Belleza</a>
+    <a href="#">Hogar</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Elegancia que se siente</h1>
+  <p>Accesorios diseñados para resaltar tu estilo único</p>
+  <button onclick="irProductos()">Comprar ahora</button>
+</section>
+
+<section class="productos" id="productos">
+  <h2 class="titulo">Nuestros favoritos</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+      <h3>Collar Minimalista</h3>
+      <p class="precio">$59.900</p>
+      <button onclick="comprar()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+      <h3>Pulsera Elegante</h3>
+      <p class="precio">$49.900</p>
+      <button onclick="comprar()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+      <h3>Anillo Dorado</h3>
+      <p class="precio">$39.900</p>
+      <button onclick="comprar()">Comprar</button>
+    </div>
+  </div>
+</section>
+
+<section class="beneficios">
+  <div>
+    <h4>Envío gratis</h4>
+    <p>En pedidos seleccionados</p>
+  </div>
+  <div>
+    <h4>Pago contra entrega</h4>
+    <p>Compra segura</p>
+  </div>
+  <div>
+    <h4>Garantía</h4>
+    <p>30 días de respaldo</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ANHELO - Elegancia en cada detalle</p>
+</footer>
+
+<script>
+function irProductos() {
+  document.getElementById("productos").scrollIntoView({behavior: "smooth"});
+}
+
+function comprar() {
+  window.location.href = "LINK_DE_DROPI";
+}
+</script>
+
+</body>
+</html>
